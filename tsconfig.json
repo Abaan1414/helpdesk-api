@@ -1,0 +1,34 @@
+{
+  "compilerOptions": {
+    /* Project structure */
+    "rootDir": "./src",
+    "outDir": "./dist",
+
+    /* Environment */
+    "target": "ES2020",
+    "module": "commonjs",
+    "moduleResolution": "node",
+
+    /* Type support */
+    "types": ["node"],
+    "resolveJsonModule": true,
+
+    /* Interop (fixes express/cors default import errors) */
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+
+    /* Recommended */
+    "strict": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+
+    /* Dev experience */
+    "sourceMap": true,
+
+    /* Keep builds clean */
+    "noEmitOnError": true
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules", "dist"]
+}
+
